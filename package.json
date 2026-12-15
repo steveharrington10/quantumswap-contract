@@ -1,0 +1,32 @@
+{
+  "name": "quantumswap-contract",
+  "version": "1.0.0",
+  "description": "QuantumSwap token contract for the QuantumCoin blockchain",
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "test:compile": "node --test test/compile.test.js",
+    "devnet": "node scripts/devnet.js ensure",
+    "test": "npm run compile && node --test test/compile.test.js && node scripts/devnet.js ensure && node --test --test-concurrency=1 test/token.test.js test/negative.test.js",
+    "deploy": "node scripts/deploy.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quantumswapdex/quantumswap-contract.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/quantumswapdex/quantumswap-contract/issues"
+  },
+  "homepage": "https://github.com/quantumswapdex/quantumswap-contract#readme",
+  "devDependencies": {
+    "@quantumcoin/solc": "0.7.7",
+    "quantumcoin": "^8.0.4"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
